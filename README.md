@@ -79,10 +79,9 @@ int main() {
 ~~~
 # OUTPUT
 
-<img width="1600" height="845" alt="excd1" src="https://github.com/user-attachments/assets/1ec83b78-9cb1-4bbe-80e1-740ee0a13882" />
+<img width="1726" height="911" alt="cd1" src="https://github.com/user-attachments/assets/40e9c661-848d-4dd5-98c8-2db9e0e5f2a4" />
 
-<img width="1600" height="852" alt="excd2" src="https://github.com/user-attachments/assets/43eeb81b-8625-464d-8d8a-97caf62959ad" />
-
+<img width="1719" height="915" alt="cd2" src="https://github.com/user-attachments/assets/568e62b7-6df4-42b5-8942-82a2bdf141be" />
 
 # RESULT
 ### The program to implement a symbol table is executed and the output is verified.
